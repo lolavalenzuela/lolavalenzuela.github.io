@@ -105,6 +105,16 @@ a.pill--light:hover { background: transparent; color: var(--bg); box-shadow: ins
 }
 .nav__links a:not(.pill):hover::after,
 .nav__links a[aria-current="page"]::after { transform: scaleX(1); }
+/* botón de idioma */
+.lang-switch {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 30px; height: 30px; padding: 0 8px; border-radius: 999px;
+  box-shadow: inset 0 0 0 1px currentColor;
+  transition: background .3s var(--ease), color .3s var(--ease);
+}
+.lang-switch:hover { background: var(--ink); color: var(--bg); box-shadow: none; }
+.nav.is-dark .lang-switch:hover { background: #fff; color: var(--ink); }
+.nav__links a.lang-switch::after { display: none; }
 .nav.is-scrolled { background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
 /* nav en blanco cuando pasa sobre la foto a pantalla completa */
 .nav.is-dark { color: #fff; background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
@@ -114,7 +124,11 @@ a.pill--light:hover { background: transparent; color: var(--bg); box-shadow: ins
 @media (max-width: 760px) {
   .nav { grid-template-columns: 1fr auto; }
   .nav__mid { display: none; }
-  .nav__links { gap: 14px; }
+  .nav__links { gap: 10px; white-space: nowrap; }
+  .nav__links.meta { font-size: 10px; letter-spacing: .04em; }
+  .nav__links .pill { padding: 0 10px; font-size: 10px; height: 28px; }
+  .lang-switch { min-width: 26px; height: 26px; padding: 0 6px; }
+  .nav__name { font-size: 13px; white-space: nowrap; }
   .nav__links .hide-sm { display: none; }
 }
 
@@ -136,13 +150,14 @@ a.pill--light:hover { background: transparent; color: var(--bg); box-shadow: ins
   font-family: var(--f-display);
   font-weight: 700;
   font-size: 7.15vw;
-  line-height: .9;
+  line-height: 1.04;   /* aire entre renglones: que ¡, comas y tildes no se toquen */
   letter-spacing: -.045em;
   text-transform: uppercase;
 }
 .headline__row {
   display: flex; align-items: center; justify-content: space-between;
   gap: .18em;
+  padding: .02em 0;
 }
 .headline .w { display: inline-block; }
 .headline .pill { transform: translateY(-.15em); }
@@ -171,7 +186,7 @@ a.pill--light:hover { background: transparent; color: var(--bg); box-shadow: ins
 
 @media (max-width: 760px) {
   .hello__intro { flex-direction: column; align-items: flex-start; }
-  .headline { font-size: 12vw; line-height: .92; }
+  .headline { font-size: 12vw; line-height: 1.06; }
   .headline__row { flex-wrap: wrap; justify-content: flex-start; column-gap: .16em; row-gap: .06em; }
   .headline .pill { height: 24px; padding: 0 10px; font-size: 9px; }
 }

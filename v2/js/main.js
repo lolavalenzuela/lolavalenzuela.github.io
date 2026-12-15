@@ -159,7 +159,7 @@
     btn.addEventListener('click', async () => {
       const label = btn.querySelector('[data-copy-label]') || btn;
       const old = label.textContent;
-      try { await navigator.clipboard.writeText(btn.dataset.copy); label.textContent = 'Copiado ✓'; }
+      try { await navigator.clipboard.writeText(btn.dataset.copy); label.textContent = document.documentElement.lang === 'en' ? 'Copied ✓' : 'Copiado ✓'; }
       catch { window.location.href = 'mailto:' + btn.dataset.copy; return; }
       setTimeout(() => { label.textContent = old; }, 1800);
     });
