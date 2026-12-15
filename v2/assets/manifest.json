@@ -1,0 +1,428 @@
+{
+"about/foto": {
+"w": 1050,
+"h": 1400,
+"sizes": [
+800,
+1050
+]
+},
+"conex/afiche-local": {
+"w": 970,
+"h": 1458,
+"sizes": [
+970
+]
+},
+"conex/bolso": {
+"w": 864,
+"h": 1184,
+"sizes": [
+864
+]
+},
+"conex/gondola": {
+"w": 736,
+"h": 1094,
+"sizes": [
+736
+]
+},
+"conex/logo": {
+"w": 405,
+"h": 405,
+"sizes": [
+405
+]
+},
+"conex/parada": {
+"w": 798,
+"h": 1290,
+"sizes": [
+798
+]
+},
+"frakto/portada": {
+"w": 1100,
+"h": 1068,
+"sizes": [
+800,
+1100
+]
+},
+"frakto/still-1": {
+"w": 720,
+"h": 1280,
+"sizes": [
+720
+]
+},
+"frakto/still-2": {
+"w": 720,
+"h": 1280,
+"sizes": [
+720
+]
+},
+"frakto/still-3": {
+"w": 720,
+"h": 1280,
+"sizes": [
+720
+]
+},
+"frakto/still-4": {
+"w": 720,
+"h": 1280,
+"sizes": [
+720
+]
+},
+"frakto/still-5": {
+"w": 720,
+"h": 1280,
+"sizes": [
+720
+]
+},
+"frakto/still-6": {
+"w": 720,
+"h": 1280,
+"sizes": [
+720
+]
+},
+"frakto/still-7": {
+"w": 720,
+"h": 1280,
+"sizes": [
+720
+]
+},
+"fuera-de-servicio/afiche-1": {
+"w": 1200,
+"h": 1501,
+"sizes": [
+1200
+]
+},
+"fuera-de-servicio/afiche-2": {
+"w": 1200,
+"h": 1501,
+"sizes": [
+1200
+]
+},
+"fuera-de-servicio/afiche-3": {
+"w": 1200,
+"h": 1501,
+"sizes": [
+1200
+]
+},
+"fuera-de-servicio/afiche-4": {
+"w": 1200,
+"h": 1501,
+"sizes": [
+1200
+]
+},
+"fuera-de-servicio/afiche-5": {
+"w": 1200,
+"h": 1501,
+"sizes": [
+1200
+]
+},
+"fuera-de-servicio/afiche-6": {
+"w": 1200,
+"h": 1501,
+"sizes": [
+1200
+]
+},
+"fuera-de-servicio/cartelera-1": {
+"w": 2400,
+"h": 1600,
+"sizes": [
+800,
+1600,
+2400
+]
+},
+"fuera-de-servicio/cartelera-2": {
+"w": 2400,
+"h": 1600,
+"sizes": [
+800,
+1600,
+2400
+]
+},
+"fuera-de-servicio/detalle-flecha": {
+"w": 1100,
+"h": 1100,
+"sizes": [
+800,
+1100
+]
+},
+"fuera-de-servicio/detalle-grilla": {
+"w": 1100,
+"h": 1100,
+"sizes": [
+800,
+1100
+]
+},
+"fuera-de-servicio/detalle-titular": {
+"w": 1600,
+"h": 1100,
+"sizes": [
+800,
+1600
+]
+},
+"fuera-de-servicio/fanzine": {
+"w": 1656,
+"h": 1172,
+"sizes": [
+800,
+1656
+]
+},
+"moluscos/anatomia": {
+"w": 842,
+"h": 595,
+"sizes": [
+842
+]
+},
+"moluscos/corales": {
+"w": 949,
+"h": 798,
+"sizes": [
+800,
+949
+]
+},
+"moluscos/escultores": {
+"w": 842,
+"h": 595,
+"sizes": [
+842
+]
+},
+"moluscos/pared-1": {
+"w": 842,
+"h": 186,
+"sizes": [
+842
+]
+},
+"moluscos/pared-2": {
+"w": 842,
+"h": 186,
+"sizes": [
+842
+]
+},
+"moluscos/pared-3": {
+"w": 842,
+"h": 186,
+"sizes": [
+842
+]
+},
+"moluscos/poster-1": {
+"w": 1280,
+"h": 960,
+"sizes": [
+800,
+1280
+]
+},
+"moluscos/poster-2": {
+"w": 1280,
+"h": 960,
+"sizes": [
+800,
+1280
+]
+},
+"moluscos/poster-3": {
+"w": 1280,
+"h": 960,
+"sizes": [
+800,
+1280
+]
+},
+"moluscos/poster-4": {
+"w": 1280,
+"h": 960,
+"sizes": [
+800,
+1280
+]
+},
+"moluscos/poster-5": {
+"w": 1280,
+"h": 960,
+"sizes": [
+800,
+1280
+]
+},
+"moluscos/titulo": {
+"w": 1248,
+"h": 926,
+"sizes": [
+800,
+1248
+]
+},
+"profundidad-metalica/render": {
+"w": 972,
+"h": 836,
+"sizes": [
+800,
+972
+]
+},
+"profundidad-metalica/still-1": {
+"w": 1920,
+"h": 886,
+"sizes": [
+800,
+1600,
+1920
+]
+},
+"profundidad-metalica/still-2": {
+"w": 1920,
+"h": 886,
+"sizes": [
+800,
+1600,
+1920
+]
+},
+"profundidad-metalica/still-3": {
+"w": 1920,
+"h": 886,
+"sizes": [
+800,
+1600,
+1920
+]
+},
+"profundidad-metalica/still-4": {
+"w": 1920,
+"h": 886,
+"sizes": [
+800,
+1600,
+1920
+]
+},
+"profundidad-metalica/still-5": {
+"w": 1920,
+"h": 886,
+"sizes": [
+800,
+1600,
+1920
+]
+},
+"profundidad-metalica/still-6": {
+"w": 1920,
+"h": 886,
+"sizes": [
+800,
+1600,
+1920
+]
+},
+"quomos/app-poster": {
+"w": 720,
+"h": 1178,
+"sizes": [
+720
+]
+},
+"quomos/cosas": {
+"w": 2200,
+"h": 1650,
+"sizes": [
+800,
+1600,
+2200
+]
+},
+"quomos/encendedores": {
+"w": 1138,
+"h": 908,
+"sizes": [
+800,
+1138
+]
+},
+"quomos/invisible": {
+"w": 2200,
+"h": 1650,
+"sizes": [
+800,
+1600,
+2200
+]
+},
+"quomos/objetos": {
+"w": 2200,
+"h": 1650,
+"sizes": [
+800,
+1600,
+2200
+]
+},
+"quomos/papelitos": {
+"w": 736,
+"h": 736,
+"sizes": [
+736
+]
+},
+"quomos/portada": {
+"w": 1280,
+"h": 1600,
+"sizes": [
+800,
+1280
+]
+},
+"quomos/sube": {
+"w": 2200,
+"h": 1650,
+"sizes": [
+800,
+1600,
+2200
+]
+},
+"quomos/teaser-poster": {
+"w": 1600,
+"h": 900,
+"sizes": [
+800,
+1600
+]
+},
+"quomos/totem-poster": {
+"w": 720,
+"h": 1040,
+"sizes": [
+720
+]
+}
+}
