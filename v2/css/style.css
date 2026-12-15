@@ -406,6 +406,19 @@ a.pill--light:hover { background: transparent; color: var(--bg); box-shadow: ins
   .g--third.g--keep, .g--half.g--keep { grid-column: span 6; }
 }
 
+/* Quomos: fotos más chicas, que no ocupen toda la pantalla al scrollear */
+.gallery--compact .g img, .gallery--compact .g video {
+  width: auto; max-width: 100%; max-height: 68vh; margin: 0 auto;
+}
+.gallery--compact .g--full, .gallery--compact .g--wide { grid-column: 2 / span 10; }
+.gallery--compact .g figcaption { text-align: center; }
+.p-hero--compact .p-hero__media--bleed { margin: 0; height: 72vh; height: 72svh; }
+@media (max-width: 760px) {
+  .gallery--compact .g--full, .gallery--compact .g--wide { grid-column: 1 / -1; }
+  .gallery--compact .g img, .gallery--compact .g video { max-height: 60vh; }
+  .p-hero--compact .p-hero__media--bleed { height: 52svh; }
+}
+
 /* reproductor: video con botón de sonido */
 .player { position: relative; }
 .player video { width: 100%; }
